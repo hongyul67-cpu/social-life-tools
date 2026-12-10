@@ -1,0 +1,96 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>월급과 지출 조건 읽기 · 사회생활 준비</title><style>:root{--ink:#18303c;--blue:#194d64;--pale:#eaf3f4}*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:var(--ink);font:16px/1.55 system-ui,"맑은 고딕",sans-serif}main{max-width:870px;margin:auto;padding:1rem}header,section{background:white;margin:.8rem 0;padding:clamp(1rem,4vw,2rem);border:1px solid #c3cfd1;border-radius:10px}header{border-top:5px solid var(--blue)}h1,h2,h3{line-height:1.32;margin:.55rem 0}a{color:var(--blue);font-weight:650}button,nav a{color:var(--blue);font:inherit;font-weight:650;background:white;border:1px solid #9cafb5;border-radius:5px;cursor:pointer;padding:.35rem .75rem}button:disabled{opacity:.45;cursor:default}nav,.controls,.identity{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.slide{margin:.65rem 0;padding:.75rem 1rem;background:var(--pale);border-left:4px solid var(--blue)}.slide p,.task-row p{margin:.35rem 0}button.primary{color:white;background:var(--blue)}label{display:block;font-weight:650;margin:.7rem 0}.identity label{flex:1 1 75px}input,textarea{width:100%;display:block;font:inherit;padding:.4rem;border:1px solid #74878d;border-radius:4px}textarea{min-height:4.3rem}.write{height:1.9rem;border-bottom:1px solid #92a1a4}.task-row{margin:1rem 0}.paper{display:none}[hidden]{display:none!important}.model{margin:.6rem 0;padding:.45rem .65rem;border:1px solid #b5c5c9}.model p{margin:.25rem 0}.model table{width:100%;border-collapse:collapse;font-size:.95em}.model td,.model th{text-align:left;border:1px solid #a7b4b8;padding:.25rem}.model caption{text-align:left;font-weight:700;padding:.2rem 0}.model svg{display:block;margin:auto;width:100%;max-width:640px;height:auto}.tables{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:.6rem}.module-nav{display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0}
+.handout{margin:.6rem 0;padding:.6rem .8rem;background:var(--pale);border-left:4px solid var(--blue)}.handout p{margin:.2rem 0 .5rem}@media screen{.drawing{overflow-x:auto}.drawing svg{min-width:560px}}@media screen and (min-width:640px){.model p.screen{display:none}}#food{width:min(100%,24rem)}
+@page{size:A4 portrait;margin:11mm}@media print{body,main,#worksheet{background:white;color:black;padding:0;margin:0;border:none;max-width:none}main>*:not(#worksheet),#worksheet button,.screen{display:none!important}.paper{display:block}h2{font-size:14pt;margin:0 0 1mm}.model,.task-row{break-inside:avoid}.model{font-size:8.6pt;line-height:1.25;margin:1mm 0;padding:1.2mm 2.5mm}.model svg{width:150mm}.model svg.tool{width:132mm}.model table{font-size:8.3pt}.model td,.model th{padding:.3mm 1.2mm}.tables{grid-template-columns:1fr 1fr;gap:2.5mm}.task-row{margin:1.2mm 0}.task-row p{font-size:9.4pt;margin:0;line-height:1.3}.task-row b{font-size:10.4pt}.write{height:6mm}p.paper{font-size:10pt;margin:1mm 0}}
+.quick{border-top:1px solid #c4cfd3;padding:.8rem 0}.quick p{margin:.3rem 0}.quick button{margin:.25rem .4rem .25rem 0}.quick [role=status]{color:#234e61;font-weight:650}.practice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:.2rem 1.4rem}@media print{.write{height:7.6mm}.task-row{margin:.5mm 0;line-height:1.25}.model{font-size:8pt}.model table{font-size:7.9pt}.model p{margin:.7mm 0}.task-row b,.task-row p{display:inline}.task-row p:before{content:"　"}}</style></head>
+<body><main><header><a href="index.html">사회생활 준비 도구 모음</a><p>사회생활 준비 · 집중 수업 1~2차시 · 학기 편성 1~5주</p><h1>월급과 지출 조건 읽기</h1><p>제조 회사에 처음 들어간 가상 신입의 급여 명세와 지출 카드로 한 달 예산을 짭니다. 받을 돈, 꼭 나갈 돈, 줄일 수 있는 돈을 나누고 조건이 바뀌면 다시 계산하세요.</p><p class="screen">금액은 모두 수업용 가상 값입니다. 공제 금액은 실제 요율로 계산한 것이 아니며, 자신의 월급이나 가정 형편은 쓰지 않습니다.</p><nav aria-label="수업 자료"><a href="#slides">설명 슬라이드</a><a href="#what">식비 바꿔 보기</a><a href="#practice">주차별 연습</a><a href="#worksheet">인쇄 학습지</a><a href="#assignment">파일 과제</a></nav></header>
+<section id="slides"><h2>설명 슬라이드</h2><article class="slide"><small>1주 · 1차시</small><h3>월급과 통장에 들어오는 돈은 다르다</h3><p>명세의 <b>지급</b>은 회사가 준 돈 전부이고 <b>공제</b>는 보험료와 세금으로 먼저 빠지는 돈입니다. 예산에는 지급에서 공제를 뺀 <b>실수령액</b>을 넣습니다.</p><p>시범: 지급 2,000,000원, 공제 180,000원 → 예산에 넣을 돈은 1,820,000원</p><p><b>공제된 돈은 아예 없어지는 돈일까요?</b></p></article>
+<article class="slide" hidden><small>2주 · 1차시</small><h3>매달 같은 돈과 달라지는 돈</h3><p><b>고정비</b>는 매달 금액이 거의 같고, <b>변동비</b>는 쓰기에 따라 달라집니다. 매달 내지만 금액이 바뀌는 것도 있습니다. 애매한 항목은 <b>무엇을 기준으로 나누었는지</b> 이유를 적습니다.</p><p>시범: 정수기 대여료 → 고정비. 택시비 → 변동비. 매달 내는 수도요금 → 쓴 만큼 달라지므로 변동비.</p><p><b>같은 항목을 두 사람이 다르게 나누어도 괜찮을까요?</b></p></article>
+<article class="slide" hidden><small>3주 · 1차시</small><h3>주마다 더해 월 합계와 맞춘다</h3><p>지출을 쓴 날에 적고 <b>주마다 합계</b>를 냅니다. 네 주를 더한 값과 항목별로 더한 값이 같아야 합니다. 다르면 빠진 주나 두 번 적은 항목을 찾습니다.</p><p>시범: 주별 30,000+20,000+25,000+15,000=90,000원, 항목별 교통 40,000+간식 50,000=90,000원으로 같음</p><p><b>두 합계가 다르면 어디부터 볼까요?</b></p></article>
+<article class="slide" hidden><small>4주 · 1차시</small><h3>잔액 = 실수령액 − 지출 − 저축</h3><p>조건을 바꿀 때는 <b>한 항목만</b> 바꿉니다. 지출이 줄어든 만큼 잔액이 늘어납니다. 계산한 뒤 바뀐 금액과 잔액의 차이가 같은지 확인합니다.</p><p>시범: 잔액 50,000원에서 여가를 20,000원 줄이면 잔액 70,000원. 차이 20,000원으로 맞음.</p><p><b>두 항목을 한꺼번에 바꾸면 무엇을 알기 어려울까요?</b></p></article>
+<article class="slide" hidden><small>5주 · 1차시</small><h3>먼저 지킬 돈, 조정할 돈</h3><p>예상 밖의 지출이 생기면 ① <b>잔액으로 되는지</b> 보고 ② 모자라면 <b>미룰 수 없는 지출</b>을 먼저 지키고 ③ 줄일 수 있는 항목에서 뺍니다. 다시 짠 예산의 잔액이 0보다 큰지 확인합니다.</p><p>시범: 수리비 80,000원, 잔액 50,000원 → 30,000원 부족. 여가를 40,000원 줄여 잔액 10,000원.</p><p><b>저축을 줄이는 것과 여가를 줄이는 것은 무엇이 다를까요?</b></p></article><div class="controls"><button id="prev" type="button">이전 장</button><output id="position" aria-live="polite"></output><button id="next" type="button">다음 장</button></div></section>
+<section id="what"><h2>식비를 바꾸면 남는 돈은?</h2><p>다른 사람의 가상 예산입니다. 실수령 1,800,000원, 식비가 아닌 지출과 저축 1,300,000원. 식비를 움직여 잔액을 보세요.</p><label>식비 <input id="food" type="range" min="300" max="600" step="10" value="400"></label><p id="fout" role="status"></p></section>
+<section id="practice"><h2>주차별 연습</h2><p>학습지와 다른 예로 한 문항씩 풀어 보세요. 한 번 고르면 풀이가 나옵니다.</p><div class="practice-grid"><div class="quick" data-correct="0" data-explanation="지급에서 공제를 뺍니다."><small>1주 · 실수령액</small><p><b>지급 1,900,000원, 공제 150,000원이다. 예산에 넣을 돈은?</b></p><button type="button">1,750,000원</button><button type="button">1,900,000원</button><p role="status"></p></div>
+<div class="quick" data-correct="0" data-explanation="매달 같은 금액이 나가므로 고정비입니다."><small>2주 · 나누기</small><p><b>매달 금액이 같은 인터넷 요금은?</b></p><button type="button">고정비</button><button type="button">변동비</button><p role="status"></p></div>
+<div class="quick" data-correct="0" data-explanation="주별 기록에서 빠진 것이 있을 수 있습니다."><small>3주 · 합계</small><p><b>주별 합계 네 개를 더한 값이 항목별 합계보다 적다. 먼저 볼 것은?</b></p><button type="button">빠진 주나 지출</button><button type="button">저축 금액</button><p role="status"></p></div>
+<div class="quick" data-correct="1" data-explanation="덜 쓴 만큼 잔액이 늘어납니다."><small>4주 · 잔액</small><p><b>잔액 30,000원에서 간식비를 10,000원 줄이면?</b></p><button type="button">20,000원</button><button type="button">40,000원</button><p role="status"></p></div>
+<div class="quick" data-correct="0" data-explanation="미룰 수 없는 지출을 먼저 지킵니다."><small>5주 · 우선</small><p><b>갑자기 돈이 모자랄 때 먼저 지킬 지출은?</b></p><button type="button">이번 달 월세</button><button type="button">영화 관람</button><p role="status"></p></div></div></section>
+<section id="worksheet"><h2>가상 급여 명세로 짜는 한 달 예산 학습지</h2><p class="paper">사회생활 준비 1~2차시 · 1~5주　반 ______　번호 ______　이름 ____________</p><div class="model"><div class="tables"><div><table><caption>㉮ 가상 급여 명세(1주)</caption><thead><tr><th>지급</th><th>공제</th></tr></thead><tbody><tr><td>기본급 2,320,000원</td><td>국민연금 100,000원<br>건강보험 90,000원<br>고용보험 20,000원<br>소득세 10,000원</td></tr></tbody></table><table><caption>㉯ 한 달 지출 카드(2주)</caption><thead><tr><th>항목</th><th>금액</th><th>메모</th></tr></thead><tbody><tr><td>월세</td><td>400,000원</td><td>매달 같음</td></tr><tr><td>식비</td><td>480,000원</td><td>먹은 만큼</td></tr><tr><td>통신비</td><td>45,000원</td><td>매달 같음</td></tr><tr><td>전기·가스요금</td><td>40,000원</td><td>매달 내지만 쓴 만큼 달라짐</td></tr><tr><td>보험료</td><td>55,000원</td><td>매달 같음</td></tr><tr><td>여가</td><td>150,000원</td><td>줄일 수 있음</td></tr><tr><td>통근 정기권</td><td>60,000원</td><td>매달 같음</td></tr><tr><td>생활용품</td><td>70,000원</td><td>필요할 때 삼</td></tr><tr><td>저축</td><td>600,000원</td><td>따로 정해 둔 돈</td></tr></tbody></table></div><div><table><caption>㉰ 4월 지출 달력(3주)</caption><thead><tr><th>주</th><th>쓴 날과 금액(원)</th></tr></thead><tbody><tr><th>1주</th><td>1일 정기권 60,000 · 4일 식비 120,000</td></tr><tr><th>2주</th><td>9일 식비 120,000 · 11일 생활용품 40,000</td></tr><tr><th>3주</th><td>16일 식비 120,000</td></tr><tr><th>4주</th><td>23일 식비 120,000 · 26일 생활용품 30,000</td></tr></tbody></table><p>짝이 쓴 월 합계: 180,000+160,000+120,000=460,000원</p><p><b>㉱ 조건 바꾸기(4주)</b> 식비를 480,000원에서 420,000원으로 줄이면 잔액은 얼마가 될까?</p><p><b>㉲ 예상 밖의 지출(5주)</b> 출근에 쓰는 자전거의 바퀴가 휘었다. 수리비는 230,000원이고 이번 달 안에 고쳐야 한다. 월세와 보험료는 미룰 수 없다.</p></div></div></div>
+<div class="task-row"><b>1주 · 가상 월 소득 표시표</b><p>㉮에서 지급액과 공제 합계를 찾고 예산에 넣을 금액을 구하세요.</p><div class="write"></div><div class="write"></div><div class="write"></div></div>
+<div class="task-row"><b>2주 · 고정·변동 지출표</b><p>㉯를 고정비와 변동비로 나누고, 애매한 항목 하나에 이유를 쓰세요.</p><div class="write"></div><div class="write"></div><div class="write"></div></div>
+<div class="task-row"><b>3주 · 주차별 지출 달력</b><p>㉰에서 주별 합계를 구하고 짝의 월 합계가 맞는지 확인하세요.</p><div class="write"></div><div class="write"></div><div class="write"></div></div>
+<div class="task-row"><b>4주 · 조건별 월간 예산표</b><p>㉮와 ㉯로 잔액을 구하고 ㉱처럼 바꾸었을 때의 잔액과 비교하세요.</p><div class="write"></div><div class="write"></div><div class="write"></div></div>
+<div class="task-row"><b>5주 · 수리비 반영 가상 예산</b><p>㉲의 수리비를 처음 예산에 넣고, 먼저 지킬 지출과 조정할 지출을 골라 다시 짜세요.</p><div class="write"></div><div class="write"></div><div class="write"></div></div>
+<button id="print" type="button">빈 학습지 A4 인쇄</button></section>
+<section id="assignment"><h2>개인 파일 과제 · 가상 월간 예산</h2><a href="#worksheet">학습지의 자료 다시 보기</a><form id="answer" data-tool="paybudget" data-task="사회생활 준비 1~2차시 · 월급과 지출 조건 읽기"><div class="identity"><label>반<input name="cls" maxlength="40" required></label><label>번호<input name="num" maxlength="20" required></label><label>이름<input name="student" maxlength="40" required></label></div>
+<label>1주 · 가상 월 소득 표시표<textarea name="part1" placeholder="지급액, 공제 합계, 예산에 넣을 금액을 쓰세요." maxlength="400" required></textarea></label>
+<label>2주 · 고정·변동 지출표<textarea name="part2" placeholder="고정비와 합계, 변동비와 합계, 애매한 항목의 이유를 쓰세요." maxlength="600" required></textarea></label>
+<label>3주 · 주차별 지출 달력<textarea name="part3" placeholder="네 주의 합계, 바른 월 합계, 짝이 빠뜨린 것을 쓰세요." maxlength="500" required></textarea></label>
+<label>4주 · 조건별 월간 예산표<textarea name="part4" placeholder="지출과 저축의 합, 처음 잔액, 바뀐 잔액, 차이를 쓰세요." maxlength="500" required></textarea></label>
+<label>5주 · 수리비 반영 가상 예산<textarea name="part5" placeholder="부족한 금액, 지킬 지출, 조정할 지출, 새 잔액을 쓰세요." maxlength="700" required></textarea></label><button class="primary" type="submit">답안 파일 내려받기</button><p role="status" id="status"></p><p>내려받은 파일을 선생님이 안내한 곳에 제출하세요.</p></form></section><nav class="module-nav screen" aria-label="과목 안 이동"><a href="index.html">← 사회생활 준비 도구 모음</a></nav></main><script>'use strict';
+const slides = Array.from(document.querySelectorAll('.slide'));
+const prev = document.querySelector('#prev');
+const next = document.querySelector('#next');
+let current = 0;
+
+function showSlide(index) {
+  current = index;
+  slides.forEach((slide, i) => slide.hidden = i !== index);
+  document.querySelector('#position').textContent = (index + 1) + ' / ' + slides.length;
+  prev.disabled = index === 0;
+  next.disabled = index === slides.length - 1;
+}
+prev.addEventListener('click', () => showSlide(current - 1));
+next.addEventListener('click', () => showSlide(current + 1));
+showSlide(0);
+
+function showFood() {
+  const food = Number(document.querySelector('#food').value) * 1000, left = 1800000 - 1300000 - food, won = v => Math.abs(v).toLocaleString('ko-KR') + '원';
+  document.querySelector('#fout').textContent = '식비 ' + won(food) + ' → ' + (left >= 0 ? '잔액 ' + won(left) : won(left) + ' 부족. 다른 지출을 줄이거나 저축을 조정해야 합니다.');
+}
+document.querySelector('#food').addEventListener('input', showFood);
+showFood();
+
+document.querySelectorAll('.quick').forEach(card => {
+  const choices = card.querySelectorAll('button');
+  choices.forEach((button, index) => button.addEventListener('click', () => {
+    for (const choice of choices) choice.disabled = true;
+    const result = card.querySelector('[role=status]');
+    const correct = index === Number(card.dataset.correct);
+    result.textContent = (correct ? '맞았습니다. ' : '다시 살펴보세요. ') + card.dataset.explanation;
+  }));
+});
+document.querySelector('#print').addEventListener('click', () => window.print());
+
+const form = document.querySelector('#answer');
+let previous = '';
+let id = '';
+form.addEventListener('input', event => event.target.setCustomValidity(''));
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  for (const field of form.querySelectorAll('[required]')) {
+    if (!field.value.trim()) {
+      field.setCustomValidity('내용을 입력하세요.');
+      field.reportValidity();
+      return;
+    }
+  }
+  const read = key => form.elements.namedItem(key).value.trim();
+  const answers = Array.from(form.querySelectorAll('textarea'), field =>
+    field.labels[0].textContent.trim() + ' · ' + field.value.trim());
+  const payload = {type:'practice-answer-v1', tool:form.dataset.tool, cls:read('cls'), num:read('num'),
+    name:read('student'), task:form.dataset.task, answers};
+  const signature = JSON.stringify(payload);
+  if (previous !== signature) { id = crypto.randomUUID(); previous = signature; }
+  const file = new Blob([JSON.stringify({...payload,id},null,2)], {type:'application/json'});
+  const url = URL.createObjectURL(file);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = [payload.cls,payload.num,payload.name,payload.tool].join('_').replace(/[<>:"/\\|?*]/g,'_') + '.json';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url),30000);
+  document.querySelector('#status').textContent = '답안 파일을 내려받았습니다. 선생님이 안내한 곳에 제출하세요.';
+});</script>
+<script src="https://hongyul67-cpu.github.io/links/answer-submit.js" defer></script>
+</body></html>
