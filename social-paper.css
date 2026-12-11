@@ -1,4 +1,21 @@
 .case-note { padding: .65rem; border-left: 4px solid var(--blue); background: var(--pale); }
+@media screen {
+  .week-example { border-top: 1px solid #9fbbbf; margin-top: 1rem; }
+  .week-example h4 { margin: .8rem 0; }
+  .week-example table, .week-support table { width: 100%; border-collapse: collapse; margin: .75rem 0; background: white; }
+  .week-example :is(td, th), .week-support :is(td, th) { border: 1px solid #a5b7bb; text-align: left; padding: .45rem; word-break: keep-all; }
+  :is(.week-example, .week-support) details { overflow: auto; margin: .8rem 0; }
+  :is(.week-example, .week-support) summary { cursor: pointer; font-weight: bold; }
+  .week-links { margin-top: 1rem; }
+  #choose-week button[aria-pressed="true"], .week-links .one-page { background: var(--blue); color: white; }
+  #practice .practice-grid { display: block; margin-top: 1rem; }
+  #assignment .origin { border-top: 1px solid #b5c5c9; padding-top: 1rem; }
+  @media (max-width: 560px) {
+    .week-example table, .week-support table { font-size: .9rem; }
+    .week-example :is(td, th), .week-support :is(td, th) { padding: .35rem; overflow-wrap: anywhere; }
+    .week-example { overflow-wrap: anywhere; }
+  }
+}
 @page { size: A4 portrait; margin: 10mm }
 @media print {
   body, main, #worksheet { padding: 0; margin: 0; border: 0; max-width: none; color: #000; background: #fff; }
