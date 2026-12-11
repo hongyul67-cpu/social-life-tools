@@ -1,0 +1,26 @@
+.case-note { padding: .65rem; border-left: 4px solid var(--blue); background: var(--pale); }
+@page { size: A4 portrait; margin: 10mm }
+@media print {
+  body, main, #worksheet { padding: 0; margin: 0; border: 0; max-width: none; color: #000; background: #fff; }
+  main > :not(#worksheet), #worksheet button, .screen { display: none !important; }
+  .paper { display: block; }
+  #worksheet { font: 11pt/1.45 "Malgun Gothic", sans-serif; word-break: keep-all; }
+  #worksheet h2 { font-size: 15pt; margin: 0 0 2mm; }
+  #worksheet p { margin: 1.5mm 0; }
+  .model { margin: 2mm 0; padding: 2mm; }
+  .model table { font-size: 10.5pt; }
+  .model th, .model td { padding: 1.35mm 1.6mm; border-color: #444; }
+  .model caption { margin: 1mm 0; }
+  .tables { grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .paper-2 .tables { grid-template-columns: 1fr; gap: 1mm; }
+  .paper-2 .model { line-height: 1.6; padding: 3mm 5mm; }
+  .paper-2 .model td { padding: 2mm; }
+  .preparation h3 { font-size: 12pt; margin-bottom: 1mm; }
+  .preparation .scratch { padding-top: 3mm; }
+  .responses { break-before: page; }
+  .task-row { margin: 4mm 0; break-inside: avoid; }
+  .task-row b { font-size: 11.5pt; }
+  .write { height: 10.5mm; border-color: #526573; }
+  .paper-3 .task-row { margin: 2mm 0; }
+  .paper-3 .write { height: 9.1mm; }
+}
