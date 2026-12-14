@@ -19,7 +19,7 @@
 @page { size: A4 portrait; margin: 10mm }
 @media print {
   body, main, #worksheet { padding: 0; margin: 0; border: 0; max-width: none; color: #000; background: #fff; }
-  main > :not(#worksheet), #worksheet button, .screen { display: none !important; }
+  body:not(.slide-activity-page) main > :not(#worksheet), #worksheet button, .screen { display: none !important; }
   .paper { display: block; }
   #worksheet { font: 11pt/1.45 "Malgun Gothic", sans-serif; word-break: keep-all; }
   #worksheet h2 { font-size: 15pt; margin: 0 0 2mm; }
